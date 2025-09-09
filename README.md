@@ -1,4 +1,4 @@
-# 🚀 Project Task - Multi-Project Portfolio
+# 🚀 Projects
 
 A comprehensive collection of three powerful web applications built with Python, showcasing different domains of software development: AI-powered code analysis, financial management, and document processing.
 
