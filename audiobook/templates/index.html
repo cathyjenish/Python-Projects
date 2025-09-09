@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF to Audiobook Converter</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card mt-5">
+                    <div class="card-header bg-primary text-white">
+                        <h2 class="mb-0">PDF to Audiobook Converter</h2>
+                    </div>
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-6">
+                                <form id="upload-form" enctype="multipart/form-data">
+                                    <div class="form-group">
+                                        <label for="file" class="font-weight-bold">Upload PDF File:</label>
+                                        <input type="file" class="form-control-file" id="file" name="file" accept=".pdf" required>
+                                        <small class="form-text text-muted">Select a PDF file to convert to audiobook</small>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-block">
+                                        <i class="fas fa-upload"></i> Upload PDF
+                                    </button>
+                                </form>
+
+                                <div id="preview" class="mt-4"></div>
+                            </div>
+                            <div class="col-md-6">
+                                <div id="controls" class="mt-4" style="display:none;">
+                                    <h5 class="border-bottom pb-2">Audio Settings</h5>
+                                    
+                                    <div class="form-group">
+                                        <label for="volume">Volume: <span id="volume-value">50%</span></label>
+                                        <input type="range" class="form-control-range" id="volume" min="0" max="100" value="50">
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label for="speed">Speed: <span id="speed-value">200 wpm</span></label>
+                                        <input type="range" class="form-control-range" id="speed" min="100" max="300" value="200">
+                                    </div>
+                                    
+                                    <button id="convert" class="btn btn-success btn-block">
+                                        <i class="fas fa-play"></i> Convert to Audiobook
+                                    </button>
+                                </div>
+
+                                <div id="audio-link" class="mt-4" style="display:none;">
+                                    <div class="alert alert-success">
+                                        <h5><i class="fas fa-check-circle"></i> Conversion Complete!</h5>
+                                        <p>Your audiobook is ready! Play it directly or download.</p>
+                                        <div class="d-flex justify-content-between align-items-center">
+                                            <button id="play-btn" class="btn btn-success">
+                                                <i class="fas fa-play"></i> Play Audio
+                                            </button>
+                                            <a id="download" class="btn btn-info" href="#" target="_blank">
+                                                <i class="fas fa-download"></i> Download Audio
+                                            </a>
+                                        </div>
+                                        <audio id="audio-player" controls class="mt-3 w-100" style="display:none;"></audio>
+                                        <div id="audio-visual" class="mt-3 text-center" style="display:none;">
+                                            <div id="playing-animation" class="mt-2" style="display:none;">
+                                                <div class="audio-wave">
+                                                    <div class="wave-bar"></div>
+                                                    <div class="wave-bar"></div>
+                                                    <div class="wave-bar"></div>
+                                                    <div class="wave-bar"></div>
+                                                    <div class="wave-bar"></div>
+                                                </div>
+                                                <p class="mt-2">Playing...</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-dyZt+6X6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q6Q==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom JavaScript -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
