@@ -225,18 +225,7 @@ pip install -r requirements.txt
 | Expense Tracker | Python | Streamlit, Pandas, Plotly | Medium |
 | Audiobook Converter | Python | Flask, PyMuPDF, pyttsx3 | Medium |
 
-## 🤝 Contributing
 
-1. Choose a project to contribute to
-2. Fork the repository
-3. Create a feature branch
-4. Make your changes
-5. Test thoroughly
-6. Submit a pull request
-
-## 📄 License
-
-This project collection is open source and available under the [MIT License](LICENSE).
 
 ## 📞 Support
 
@@ -245,12 +234,5 @@ For questions or issues related to specific projects:
 - **Expense Tracker**: Check the `expense_tracker/README.md`
 - **Audiobook Converter**: Check the `audiobook/README.md`
 
-## 🎉 Getting Started
-
-1. Choose a project that interests you
-2. Follow the installation instructions above
-3. Run the application and explore its features
-4. Use the demo GIFs as reference for expected functionality
-5. Experiment with the sample files provided
 
 Each project demonstrates different aspects of Python development and can serve as a foundation for further customization and enhancement.
